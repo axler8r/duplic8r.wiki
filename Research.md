@@ -22,7 +22,7 @@ The following list shows which files are read by zsh. The files are read, in ord
 | `/etc/zshenv`         | **DON'T**, leave it for sysadmins
 | `$ZDOTDIR/.zshenv`    | set paths here
 | `/etc/zprofile`       | **DON'T**, leave it for sysadmins
-| `$ZDOTDIR/.zprofile`  | **DON'T**
+| `$ZDOTDIR/.zprofile`  | prefer `$ZDOTDIR/.zshenv`
 | `/etc/zshrc`          | **DON'T**, leave it for sysadmins
 | `$ZDOTDIR/.zshrc`     | set options, aliases and functions here
 | `/etc/zlogin`         | **DON'T**, leave it for sysadmins
