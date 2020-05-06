@@ -30,6 +30,11 @@ The following list shows which files are read by zsh. The files are read, in ord
 | `$ZDOTDIR/.zlogout`   | tare down terminal, **if needed**
 | `/etc/zlogout`        | **DON'T**, leave it for sysadmins
 
+Z shell on FreeBSD:
+1. `pkg install zsh zsh-autosuggestions zsh-syntaxh-highlighting`
+1. add `source /usr/local/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh` to `$ZZDOTDIR/.zshrc`
+1. add `source /usr/local/share/zsh-autosuggestions/zsh-autosuggestions.zsh` to `$ZDOTDIR/.zshrc`
+
 ## tmux
 ## Neovim
 ## ANSI Codes
